@@ -1,0 +1,10 @@
+{
+  "svgPath": "kefirko.svg",
+  "svgFilename": "kefirko.svg",
+  "brandColor": "#299eff",
+  "tone": "neutral",
+  "exposure": 0.4,
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://kefirko.com/wp-content/uploads/2022/12/KEFIRKOLOGO.png"
+}
